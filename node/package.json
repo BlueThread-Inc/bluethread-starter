@@ -1,0 +1,14 @@
+{
+  "name": "bluethread-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Send texts with the BlueThread API and receive their events",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20.6" },
+  "scripts": {
+    "start": "node --env-file=.env src/server.js",
+    "send": "node --env-file=.env src/send.js",
+    "test": "node --test"
+  }
+}

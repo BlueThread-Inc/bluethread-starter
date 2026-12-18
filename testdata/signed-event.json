@@ -1,0 +1,8 @@
+{
+  "note": "An event signed the way BlueThread signs events, for the tests. The secret is not a real one.",
+  "secret": "whsec_AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8=",
+  "id": "evt_2a7d9c4e6b1f4a3d8e5c0b9a7f6e4d2c",
+  "timestamp": 1796400000,
+  "body": "{\"id\":\"evt_2a7d9c4e6b1f4a3d8e5c0b9a7f6e4d2c\",\"type\":\"message.received\",\"created_at\":\"2026-12-05T15:31:48Z\",\"data\":{\"message\":{\"id\":\"msg_3e5a7c9b1d2f4a6b8c0d2e4f6a8b0c1d\",\"direction\":\"inbound\",\"status\":\"received\",\"from\":\"+14165550142\",\"line\":\"main\",\"channel\":\"imessage\",\"text\":\"Perfect, thanks!\",\"attachments\":[],\"created_at\":\"2026-12-05T15:31:48Z\"}}}",
+  "signature": "v1,PMnbrSay1davdFJFh8lZgFXTvx9iXZ3kBC0OLVInE8E="
+}
