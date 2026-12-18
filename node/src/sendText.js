@@ -5,7 +5,8 @@ export async function sendText(client, crm, { to, text, line, kind, idempotencyK
   if (await crm.isOptedOut(to)) return { skipped: 'opted_out' };
   try {
     const message = await client.sendMessage({ to, text, line, kind, idempotencyKey });
-    await crm.onSent(message);
+    // Optional: a CRM that records each message as it goes out
+    await crm.onSent?.(message);
     return { message };
   } catch (err) {
     // Final: they opted out where we hadn't heard yet. Record it, don't retry.

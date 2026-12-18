@@ -16,5 +16,8 @@ def send_text(client, crm, to, text, idempotency_key, line=None, kind=None):
             crm.on_opt_out(address=to, line=line, at=datetime.now(timezone.utc).isoformat())
             return {"skipped": "opted_out"}
         raise
-    crm.on_sent(message)
+    # Optional: a CRM that records each message as it goes out
+    on_sent = getattr(crm, "on_sent", None)
+    if on_sent:
+        on_sent(message)
     return {"message": message}
